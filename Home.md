@@ -20,3 +20,9 @@ Reference list
 ==============
 - Sloan digital sky survey (SDSS): http://www.sdss.org
 - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
+
+
+TODO list
+=========
+- Ask access/sql dump of the lofar metadata db
+- Compare the lofar metadata from sql dump with metadata in measurements sets
