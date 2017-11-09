@@ -1,0 +1,22 @@
+LOFAR archive
+=============
+- website: https://lta.lofar.eu
+
+How to get access
+-----------------
+- create account, create affiliation -> follow instructions at login button
+    + after creating account we cannot login: Could not login user to database http://db.lofar.target.nl
+    + cannot change the password (username or password is not valid message)
+- After reading the wiki, access needs to be granted by Science operations and support. This is not clear by following the login instructions
+- We cannot find contact information in the contact list we find from following the wiki. We do find an adress using google.
+- e-mail send to gain access / approve accounts
+
+Observations when using the archive
+-----------------------------------
+- when using the search functionality on the lofar lta (https://lta.lofar.eu/Lofar?product=Simple&mode=query_page_object), if we put a location (ra/dec) it returns no results.
+
+
+Reference list
+==============
+- Sloan digital sky survey (SDSS): http://www.sdss.org
+- Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
