@@ -15,12 +15,11 @@ Observations when using the archive
 -----------------------------------
 - when using the search functionality on the lofar lta (https://lta.lofar.eu/Lofar?product=Simple&mode=query_page_object), if we put a location (ra/dec) it returns no results.
 
-
-Reference list
-==============
+Useful links
+============
 - Sloan digital sky survey (SDSS): http://www.sdss.org
 - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
-
+- Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
 TODO list
 =========
