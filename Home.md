@@ -20,6 +20,8 @@ Useful links
 - Sloan digital sky survey (SDSS): http://www.sdss.org
 - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
 - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
+- [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/)
+- [ADQL](http://cdsportal.u-strasbg.fr/adqltuto/)
 
 TODO list
 =========
