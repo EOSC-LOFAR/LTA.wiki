@@ -25,15 +25,19 @@ Useful links
 
 TODO
 ====
-- understand I/O data incl. associated metadata and granularity (e.g. a hierarchy of catalog->dataset->distribution (FITS, HDF5 formats))
-- LOFAR LTA data accessibility:
-  [web front-end](https://lta.lofar.eu/)
-  [XML-based web service](https://lta-dbview.lofar.eu/DbView)
-- LOFAR LTA metadata example files + XML schema in the shared project folder (Google Drive)
-- [LOFAR DBView Web Service](https://lta-dbview.lofar.eu/DbView)
-  - identify relevant tables/columns in db schema for the "RDF/semantification" step
+- LOFAR LTA data access
+  - [web interface](https://lta.lofar.eu/)
+  - [web service](https://lta-dbview.lofar.eu/DbView)
+- see the LOFAR LTA metadata example files + XML schema in the shared project folder (Google Drive)
+- understand what type of data incl. associated metadata, formats etc. are used
+- can the data be structured e.g. in the following hierarchy: _catalog->dataset->distribution_ for use of the [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint)?
+- identify which tables in [LOFAR DBView](https://lta-dbview.lofar.eu/DbView) schema are relevant for the "semantification" step (RDB->RDF)
+- identify relevant vocabularies and ontologies (e.g. DCMI, DCAT, IVOA Ontology)
 - cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
-- Linked/FAIR data tools: Virtuoso RDF store, FAIR Data Point, OpenRefine
-
-====
-- links to Story Telling project - storing/recalling queries and results sets via URLs
+- potential list of Linked/FAIR Data tools and services:
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/)
+  - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint)
+  - [OpenRefine](https://github.com/OpenRefine)
+  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
+  - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [Zenodo](https://zenodo.org/)
