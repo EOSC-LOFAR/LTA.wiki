@@ -25,15 +25,15 @@ Useful links
 
 TODO
 ====
-- LOFAR LTA data access:
-  [front-end](https://lta.lofar.eu/)
+- understand I/O data incl. associated metadata and granularity (e.g. a hierarchy of catalog->dataset->distribution (FITS, HDF5 formats))
+- LOFAR LTA data accessibility:
+  [web front-end](https://lta.lofar.eu/)
   [XML-based web service](https://lta-dbview.lofar.eu/DbView)
 - LOFAR LTA metadata example files + XML schema in the shared project folder (Google Drive)
 - [LOFAR DBView Web Service](https://lta-dbview.lofar.eu/DbView)
   - identify relevant tables/columns in db schema for the "RDF/semantification" step
-- describe the data(sets) at different granularities, if applicable  (e.g. a hierarchy of catalog->dataset->distribution (FITS, HDF5 formats))
-Ask access/sql dump of the lofar metadata db
-- Compare the lofar metadata from sql dump with metadata in measurements sets
+- cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
+- FAIR-related tools:  Virtoso Universal Server, FAIR Data Point metadata service, OpenRefine
 
 IDEA
 ====
