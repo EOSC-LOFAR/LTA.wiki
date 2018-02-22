@@ -29,8 +29,7 @@ TODO
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
 - see the LOFAR LTA metadata example files + XML schema in the shared project folder (Google Drive)
-- understand what type of data incl. associated metadata, formats etc. are used
-- can the data be structured e.g. in the following hierarchy: _catalog->dataset->distribution_ for use of the [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint)?
+- understand what type of data incl. associated metadata, formats etc. are used and how the data(sets) are structured (e.g. _catalog->dataset->distribution_ for use of the [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) metadata service)
 - identify which tables in [LOFAR DBView](https://lta-dbview.lofar.eu/DbView) schema are relevant for the "semantification" step (RDB->RDF)
 - identify relevant vocabularies and ontologies (e.g. DCMI, DCAT, IVOA Ontology)
 - cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
