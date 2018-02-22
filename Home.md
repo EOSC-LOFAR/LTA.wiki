@@ -33,7 +33,7 @@ TODO
 - [LOFAR DBView Web Service](https://lta-dbview.lofar.eu/DbView)
   - identify relevant tables/columns in db schema for the "RDF/semantification" step
 - cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
-- FAIR-related tools:  Virtoso Universal Server, FAIR Data Point metadata service, OpenRefine
+- FAIR-related tools:  Virtuoso Universal Server, FAIR Data Point metadata service, OpenRefine
 
 IDEA
 ====
