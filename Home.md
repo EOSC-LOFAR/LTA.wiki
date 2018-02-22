@@ -23,7 +23,11 @@ Useful links
 - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
 - [ADQL](http://cdsportal.u-strasbg.fr/adqltuto/) SQL-like query language
 
-TODO list
-=========
+TODO
+====
 - Ask access/sql dump of the lofar metadata db
 - Compare the lofar metadata from sql dump with metadata in measurements sets
+
+IDEA
+====
+- links to Story Telling project - storing/recalling queries and results sets via URLs
