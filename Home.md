@@ -36,6 +36,7 @@ TODO
 - potential list of Linked/FAIR Data tools and services:
   - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
+  - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
   - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
