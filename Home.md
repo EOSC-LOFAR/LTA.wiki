@@ -17,21 +17,29 @@ Observations when using the archive
 
 Useful links
 ============
-- Sloan digital sky survey (SDSS): http://www.sdss.org
-- Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
-- Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
-- [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
-- [ADQL](http://cdsportal.u-strasbg.fr/adqltuto/) SQL-like query language
-
-TODO
-====
 - LOFAR LTA data access
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
-- see the LOFAR LTA metadata example files + XML schema in the shared project folder (Google Drive)
-- understand what type of data incl. associated metadata, formats etc. are used and how the data(sets) are structured (e.g. _catalog->dataset->distribution_ for use of the [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) metadata service)
-- identify which tables in [LOFAR DBView](https://lta-dbview.lofar.eu/DbView) schema are relevant for the "semantification" step (RDB->RDF)
-- identify relevant vocabularies and ontologies (e.g. DCMI, DCAT, IVOA Ontology)
+- [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
+- example catalogs:
+  - Sloan digital sky survey (SDSS): http://www.sdss.org
+  - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
+  - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
+
+TODO
+====
+1. Get to know your data(sets) and use case.
+  - Which data are relevant or subject of this use case? (e.g. see [LOFAR DBView](https://lta-dbview.lofar.eu/DbView))
+  - How do you access the (meta)data using which protocols?
+  - Which data can (not) be referred to by persistent IDs?
+  - In what formats are the data distributed?
+  - How are the data structured or organized? (e.g. _catalog->dataset->distribution_ for use of the [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) metadata service)
+  - Is this structure machine-readable? Suggestion: Install the (Python) [FDP](https://github.com/NLeSC/ODEX-FAIRDataPoint/tree/master/fdp-api/python) and try to fill in the config file.
+  
+2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
+  - Which domain-specific vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, IVOA Ontology)
+  - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
+
 - cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
 - potential list of Linked/FAIR Data tools and services:
   - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
