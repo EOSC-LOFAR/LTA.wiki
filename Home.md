@@ -48,7 +48,7 @@ TODO
 2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
   - Which domain-specific vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, IVOA Ontology)
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
-  - "Semantify" the (meta)data i.e. transform these into RDF.
+  - "Semantify" the (meta)data i.e. transform into RDF and make these available trough services.
 
 References
 ==========
