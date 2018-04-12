@@ -26,6 +26,15 @@ Useful links
   - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
+- potential Linked/FAIR Data tools and services:
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
+  - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
+  - [grlc](https://www.research-software.nl/software/grlc) WebAPI
+  - [OpenRefine](https://github.com/OpenRefine)
+  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
+  - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [Zenodo](https://zenodo.org/)
+
 TODO
 ====
 1. Get to know your data(sets) and use case.
@@ -39,16 +48,7 @@ TODO
 2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
   - Which domain-specific vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, IVOA Ontology)
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
-
-- cross-check if the LOFAR metadata in the DB/SQL dump is consistent with metadata in the measurements sets
-- potential list of Linked/FAIR Data tools and services:
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
-  - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
-  - [grlc](https://www.research-software.nl/software/grlc) WebAPI
-  - [OpenRefine](https://github.com/OpenRefine)
-  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
-  - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
-  - [Zenodo](https://zenodo.org/)
+  - "Semantify" the (meta)data i.e. transform these into RDF.
 
 References
 ==========
