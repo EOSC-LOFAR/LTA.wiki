@@ -20,6 +20,7 @@ Useful links
 - LOFAR LTA data access
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
+  - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
 - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
 - example catalogs:
   - Sloan digital sky survey (SDSS): http://www.sdss.org
