@@ -51,6 +51,23 @@ TODO
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
   - "Semantify" the (meta)data i.e. transform into RDF and make these available trough services.
 
+Complementary Ideas
+====
+1. Improve the Search UI
+  - Create a bol.com styled faceted search
+  - Use an Oracle search interface
+    + https://apex.oracle.com/en/
+    + http://www.oracle.com/technetwork/search/oses/ses-twp-10-1-133183.pdf page 10
+  - ElasticSearch: https://www.elastic.co/products/elasticsearch + https://github.com/appbaseio/dejavu
+  - Apache Lucene + Solr: http://lucene.apache.org/solr/
+2. Apply IVOA tools
+  - http://wiki.ivoa.net/twiki/bin/view/IVOA/PublishingInTheVO
+  - http://www.euro-vo.org/?q=science/software
+  - http://saada.unistra.fr/taphandle/
+  - http://svo.cab.inta-csic.es/docs/index.php?pagename=Projects/Astronomical_Data_Centres/Publishing including ConeSearch
+  - https://github.com/csiro-rds/casda_vo_tools
+  - http://ia2.oats.inaf.it/vo-services/vo-dance
+
 References
 ==========
 Wilkinson et al. (2016) The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data, 3. doi: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
