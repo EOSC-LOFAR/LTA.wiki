@@ -56,17 +56,18 @@ Complementary Ideas
 1. Improve the Search UI
   - Create a bol.com styled faceted search
   - Use an Oracle search interface
-    + https://apex.oracle.com/en/
-    + http://www.oracle.com/technetwork/search/oses/ses-twp-10-1-133183.pdf page 10
+    + Application Express: https://apex.oracle.com/en/
+    + Secure Enterprise Search: http://www.oracle.com/technetwork/search/oses/ses-twp-10-1-133183.pdf (page 10)
   - ElasticSearch: https://www.elastic.co/products/elasticsearch + https://github.com/appbaseio/dejavu
   - Apache Lucene + Solr: http://lucene.apache.org/solr/
-2. Apply IVOA tools
-  - http://wiki.ivoa.net/twiki/bin/view/IVOA/PublishingInTheVO
-  - http://www.euro-vo.org/?q=science/software
-  - http://saada.unistra.fr/taphandle/
-  - http://svo.cab.inta-csic.es/docs/index.php?pagename=Projects/Astronomical_Data_Centres/Publishing including ConeSearch
-  - https://github.com/csiro-rds/casda_vo_tools
-  - http://ia2.oats.inaf.it/vo-services/vo-dance
+2. Apply IVOA standards and tools
+  - The Virtual Observatory (VO) is the vision that astronomical datasets and other resources should work as a seamless whole. Many projects and data centres worldwide are working towards this goal. The International Virtual Observatory Alliance (IVOA) is an organisation that debates and agrees the technical standards that are needed to make the VO possible.
+  - Publishing Data into the VO: http://wiki.ivoa.net/twiki/bin/view/IVOA/PublishingInTheVO
+  - European VO software: http://www.euro-vo.org/?q=science/software
+  - TAP Service (the "Virtuoso" of Astronomy): http://saada.unistra.fr/taphandle/
+  - Search tool #1: http://svo.cab.inta-csic.es/docs/index.php?pagename=Projects/Astronomical_Data_Centres/Publishing including ConeSearch
+  - Search tool #2: https://github.com/csiro-rds/casda_vo_tools including ConeSearch, TAP etc.
+  - Search tool #3: http://ia2.oats.inaf.it/vo-services/vo-dance including ConeSearch, TAP etc.
 
 References
 ==========
