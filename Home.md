@@ -22,6 +22,7 @@ Useful links
   - [web service](https://lta-dbview.lofar.eu/DbView)
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
 - IVOA
+  - intro to [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
   - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
   - IVOA Ontology of Instruments: [OWL](https://www.astro.umd.edu/~eshaya/astro-onto/)
   - IVOA standards: http://www.ivoa.net/documents/latest/ConeSearch.html and http://www.ivoa.net/documents/Notes/IVOAArchitecture/20101123/IVOAArchitecture-1.0-20101123.pdf
