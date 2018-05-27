@@ -74,6 +74,40 @@ Complementary Ideas
   - Search tool #2: https://github.com/csiro-rds/casda_vo_tools including ConeSearch, TAP etc.
   - Search tool #3: http://ia2.oats.inaf.it/vo-services/vo-dance including ConeSearch, TAP etc.
 
+Ontology-Schema Mapping
+====
+| LOFAR term | IVOA term | IVOA url |
+|---|---|---|
+| Ms_Version |   |   |
+| Lofar_Version |   |   |
+| Time | time | http://www.astro.umd.edu/~eshaya/astro-ont/owl/IVOAO.owl#time |
+| Antenna1 |   |   |
+| Antenna2 |   |   |
+| Feed1 |   |   |
+| Feed2 |   |   |
+| Data_Desc_Id |   |   |
+| Processor_Id |   |   |
+| Field_Id |   |   |
+| Uvw |   |   |
+| Interval |   |   |
+| Exposure |   |   |
+| Time_Centroid |   |   |
+| Scan_Number |   |   |
+| Array_Id |   |   |
+| Observation_Id |   |   |
+| State_Id |   |   |
+| Data |   |   |
+| Corrected_Data |   |   |
+| Model_Data |   |   |
+| Video_Point |   |   |
+| Sigma |   |   |
+| Weight |   |   |
+| Weight_Spectrum |   |   |
+| Flag |   |   |
+| Flag_Category |   |   |
+| Flag_Row |   |   |
+| Lofar_Full_Res_Flag |   |   |
+
 References
 ==========
 Wilkinson et al. (2016) The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data, 3. doi: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
