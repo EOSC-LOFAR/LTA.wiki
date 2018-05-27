@@ -78,7 +78,7 @@ Ontology-Schema Mapping
 ====
 | LOFAR term | IVOA term | IVOA url |
 |---|---|---|
-| Ms_Version |   |   |
+| Ms_Version |   |   |<> Comment: MeasurementSet catalogue | Main table
 | Lofar_Version |   |   |
 | Time | time | http://www.astro.umd.edu/~eshaya/astro-ont/owl/IVOAO.owl#time |
 | Antenna1 |   |   |
@@ -89,8 +89,8 @@ Ontology-Schema Mapping
 | Processor_Id |   |   |
 | Field_Id |   |   |
 | Uvw |   |   |
-| Interval |   |   |
-| Exposure |   |   |
+| Interval | dateInterval | http://www.astro.umd.edu/~eshaya/astro-ont/owl/IVOAO.owl#dateInterval |
+| Exposure | integrationTime | http://www.astro.umd.edu/~eshaya/astro-ont/owl/instruments.owl#integrationTime |
 | Time_Centroid |   |   |
 | Scan_Number |   |   |
 | Array_Id |   |   |
