@@ -1,8 +1,9 @@
 ## References
 
+ - IVOA: [About](http://ivoa.net/about/index.html) | [Glossary](http://ivoa.net/astronomers/vo_glossary.html) | [Wiki](http://wiki.ivoa.net/twiki/bin/view/IVOA)
  - [MeasurementSet Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) ([pdf](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf))
  - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
- - IVOA Ontology of Instruments: [OWL](https://www.astro.umd.edu/~eshaya/astro-onto/)
+ - [IVOA Ontology of Instruments](https://www.astro.umd.edu/~eshaya/astro-onto/)
 
 ## Ontology Mapping
 
