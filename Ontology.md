@@ -1,16 +1,20 @@
-References
-====
- - [MeasurementSet Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents)
+# References
+
+ - [MeasurementSet Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) ([pdf](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf))
  - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
  - IVOA Ontology of Instruments: [OWL](https://www.astro.umd.edu/~eshaya/astro-onto/)
 
-Ontology-Schema Mapping
-====
-| LOFAR term | IVOA term | IVOA url |
+# Ontology Mapping
+
+## MeasurementSet
+
+### Main Table
+
+| LOFAR term | IVOA term(s) | IVOA url(s) |
 |---|---|---|
-| Ms_Version |   |   |<> Comment: MeasurementSet catalogue | Main table
+| Ms_Version |   |   |
 | Lofar_Version |   |   |
-| Time | time / epoch | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#time / http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#standardEpoch |
+| Time | time <br> epoch | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#time <br> http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#standardEpoch |
 | Antenna1 |   |   |
 | Antenna2 |   |   |
 | Feed1 |   |   |
@@ -37,7 +41,12 @@ Ontology-Schema Mapping
 | Flag_Category |   |   |
 | Flag_Row |   |   |
 | Lofar_Full_Res_Flag |   |   |
-| Name |   |   |<> Comment: MeasurementSet catalogue | Antenna table
+
+### Antenna Table
+
+| LOFAR term | IVOA term(s) | IVOA url(s) |
+|---|---|---|
+| Name |   |   |
 | Lofar_station_id |   |   |
 | Type |   |   |
 | Mount |   |   |
@@ -47,7 +56,12 @@ Ontology-Schema Mapping
 | Lofar_phase_reference |   |   |
 | Flag_row |   |   |
 | Num_chan |   |   |
-| Name |   |   |<> Comment: MeasurementSet catalogue | Spectral_Window table
+
+### Spectral_Window Table
+
+| LOFAR term | IVOA term(s) | IVOA url(s) |
+|---|---|---|
+| Name |   |   |
 | Ref_frequency |   |   |
 | Chan_freq |   |   |
 | Chan_width |   |   |
