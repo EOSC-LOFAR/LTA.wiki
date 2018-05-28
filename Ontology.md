@@ -1,14 +1,14 @@
-# References
+## References
 
  - [MeasurementSet Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) ([pdf](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf))
  - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
  - IVOA Ontology of Instruments: [OWL](https://www.astro.umd.edu/~eshaya/astro-onto/)
 
-# Ontology Mapping
+## Ontology Mapping
 
-## MeasurementSet
+### MeasurementSet
 
-### Main Table
+#### Main Table
 
 | LOFAR term | IVOA term(s) | IVOA url(s) |
 |---|---|---|
@@ -42,7 +42,7 @@
 | Flag_Row |   |   |
 | Lofar_Full_Res_Flag |   |   |
 
-### Antenna Table
+#### Antenna Table
 
 | LOFAR term | IVOA term(s) | IVOA url(s) |
 |---|---|---|
@@ -50,20 +50,20 @@
 | Lofar_station_id |   |   |
 | Type |   |   |
 | Mount |   |   |
-| Position |   |   |
+| Position | position | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#position |
 | Offset |   |   |
 | Dish_diameter |   |   |
 | Lofar_phase_reference |   |   |
 | Flag_row |   |   |
 | Num_chan |   |   |
 
-### Spectral_Window Table
+#### Spectral_Window Table
 
 | LOFAR term | IVOA term(s) | IVOA url(s) |
 |---|---|---|
 | Name |   |   |
 | Ref_frequency |   |   |
-| Chan_freq |   |   |
+| Chan_freq | frequency | http://www.astro.umd.edu/~eshaya/astro-onto/owl/physics.owl#frequency |
 | Chan_width |   |   |
 | Meas_freq_ref |   |   |
 | Effective_bw |   |   |
