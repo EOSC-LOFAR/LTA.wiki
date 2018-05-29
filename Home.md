@@ -30,7 +30,7 @@ Useful links
      - [Astronomy Ontology](https://www.astro.umd.edu/~eshaya/astro-onto/) (IVOAO_root)
   - [Ontology of units of Measure](https://github.com/HajoRijgersberg/OM) (OM)
   - [QUDT Ontologies](http://www.qudt.org/) for units of measure, quantity kind, dimensions and data types
-  - [FITS](https://fits.gsfc.nasa.gov/fits_standard.html)
+  - [FITS](https://fits.gsfc.nasa.gov/)
 
 - example catalogs:
   - Sloan digital sky survey (SDSS): http://www.sdss.org
