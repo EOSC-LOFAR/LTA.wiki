@@ -1,9 +1,8 @@
 ## References
 
- - IVOA: [About](http://ivoa.net/about/index.html) | [Glossary](http://ivoa.net/astronomers/vo_glossary.html) | [Wiki](http://wiki.ivoa.net/twiki/bin/view/IVOA)
- - [MeasurementSet Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) ([pdf](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf))
- - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
- - [IVOA Ontology of Instruments](https://www.astro.umd.edu/~eshaya/astro-onto/)
+ - IVOA: [About](http://ivoa.net/about/index.html) | [Glossary](http://ivoa.net/astronomers/vo_glossary.html) | [Wiki](http://wiki.ivoa.net/twiki/bin/view/IVOA) | [Semantics Working Group](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
+ - IVOA Vocabulary: [Description](http://www.ivoa.net/documents/latest/Vocabularies.html) | [Detailed](http://www.ivoa.net/documents/REC/Semantics/Vocabularies-20091007.html) | [Download](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/)
+ - LOFAR MeasurementSet: [Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) | [Download](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf)
 
 ## Ontology Mapping
 
@@ -15,7 +14,7 @@
 |---|---|---|
 | Ms_Version |   |   |
 | Lofar_Version |   |   |
-| Time | time <br> epoch | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#time <br> http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#standardEpoch |
+| Time | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#time |
 | Antenna1 |   |   |
 | Antenna2 |   |   |
 | Feed1 |   |   |
@@ -24,8 +23,8 @@
 | Processor_Id |   |   |
 | Field_Id |   |   |
 | Uvw |   |   |
-| Interval | dateInterval | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#dateInterval |
-| Exposure | integrationTime | http://www.astro.umd.edu/~eshaya/astro-onto/owl/instruments.owl#integrationTime |
+| Interval |   |   |
+| Exposure | IntegrationTime <br> integrationTime <br> Obsexposure | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#IntegrationTime <br> www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#integrationTime <br> www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Obsexposure |
 | Time_Centroid |   |   |
 | Scan_Number |   |   |
 | Array_Id |   |   |
@@ -51,7 +50,7 @@
 | Lofar_station_id |   |   |
 | Type |   |   |
 | Mount |   |   |
-| Position | position | http://www.astro.umd.edu/~eshaya/astro-onto/owl/IVOAO.owl#position |
+| Position |   |   |
 | Offset |   |   |
 | Dish_diameter |   |   |
 | Lofar_phase_reference |   |   |
@@ -64,7 +63,7 @@
 |---|---|---|
 | Name |   |   |
 | Ref_frequency |   |   |
-| Chan_freq | frequency | http://www.astro.umd.edu/~eshaya/astro-onto/owl/physics.owl#frequency |
+| Chan_freq |   |   |
 | Chan_width |   |   |
 | Meas_freq_ref |   |   |
 | Effective_bw |   |   |
