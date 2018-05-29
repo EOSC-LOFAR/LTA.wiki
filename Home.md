@@ -37,11 +37,12 @@ Useful links
   - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
-- potential Linked/FAIR Data tools and services:
+- RDF/Linked/FAIR data tools and services:
   - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
+  - [Protege](https://protege.stanford.edu/)
   - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
   - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
   - [Zenodo](https://zenodo.org/)
