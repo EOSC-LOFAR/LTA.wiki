@@ -41,6 +41,9 @@ Useful links
   - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
   - [Zenodo](https://zenodo.org/)
 
+- other
+  - [Astropy](http://www.astropy.org/)
+
 TODO
 ====
 1. Get to know your data(sets) and use case.
