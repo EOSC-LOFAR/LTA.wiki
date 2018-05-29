@@ -21,12 +21,16 @@ Useful links
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
-- IVOA
-  - intro to [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
-  - [VO applications](http://www.ivoa.net/astronomers/applications.html)
-  - [IVOA Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) in [OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl)
-  - IVOA Ontology of Instruments: [OWL](https://www.astro.umd.edu/~eshaya/astro-onto/)
-  - IVOA standards: http://www.ivoa.net/documents/latest/ConeSearch.html and http://www.ivoa.net/documents/Notes/IVOAArchitecture/20101123/IVOAArchitecture-1.0-20101123.pdf
+
+- Physics/astronomy-related schemas, ontologies etc.
+  - [IVOA](http://www.ivoa.net/astronomers/) standards
+     - [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
+     - [VO applications](http://www.ivoa.net/astronomers/applications.html)
+     - [Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) ([OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl))
+     - [Astronomy Ontology](https://www.astro.umd.edu/~eshaya/astro-onto/) (IVOAO_root)
+  - [Ontology of units of Measure](https://github.com/HajoRijgersberg/OM) (OM)
+  - [QUDT Ontologies](http://www.qudt.org/) for units of measure, quantity kind, dimensions and data types
+
 - example catalogs:
   - Sloan digital sky survey (SDSS): http://www.sdss.org
   - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
