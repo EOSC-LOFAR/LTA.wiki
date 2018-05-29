@@ -40,7 +40,7 @@ Useful links
 - RDF/Linked/FAIR data tools and services:
   - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
-  - [Oracle RDF](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
+  - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
