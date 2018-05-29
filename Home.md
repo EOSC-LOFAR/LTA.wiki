@@ -22,7 +22,7 @@ Useful links
   - [web service](https://lta-dbview.lofar.eu/DbView)
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
 
-- Physics/astronomy-related schemas, ontologies etc.
+- Physics/astronomy-related standards, schemas, ontologies etc.
   - [IVOA](http://www.ivoa.net/astronomers/) standards
      - [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
      - [VO applications](http://www.ivoa.net/astronomers/applications.html)
@@ -30,6 +30,7 @@ Useful links
      - [Astronomy Ontology](https://www.astro.umd.edu/~eshaya/astro-onto/) (IVOAO_root)
   - [Ontology of units of Measure](https://github.com/HajoRijgersberg/OM) (OM)
   - [QUDT Ontologies](http://www.qudt.org/) for units of measure, quantity kind, dimensions and data types
+  - [FITS](https://fits.gsfc.nasa.gov/fits_standard.html)
 
 - example catalogs:
   - Sloan digital sky survey (SDSS): http://www.sdss.org
