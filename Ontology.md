@@ -12,11 +12,11 @@ The following lists all catalogues of the LOFAR LTA (currently only the Measurem
 
 ### MeasurementSet
 
-The following lists all tables of the MeasurementSet catalogue. Per table, all columns names are listed, followed by an indicator showing whether this column is relevant for our objective of finding an ontology mapping. For relevant columns, the related IVOA term(s) and url(s) are given.
+The following lists all tables of the MeasurementSet catalogue. Per table, all columns names are listed, followed by an indicator showing whether this column is relevant for our objective of finding an ontology mapping. For relevant columns, the related IVOA term(s) including their URIs/IRIs are given.
 
 #### Main Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Ms_Version | No |   |   |
 | Lofar_Version | No |   |   |
@@ -50,7 +50,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 
 #### Antenna Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Name | ? |   |   |
 | Lofar_station_id | ? |   |   |
@@ -65,55 +65,55 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 
 #### Data_description Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Feed Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Field Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Observation Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Pointing Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Polarization Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Processor Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Source Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Columns | ? |   |   |
 
 #### Spectral_Window Table
 
-| LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Name | ? |   |   |
 | Ref_frequency | ? |   |   |
