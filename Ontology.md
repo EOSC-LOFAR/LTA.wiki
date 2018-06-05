@@ -34,7 +34,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | Time_Centroid | ? |   |   |
 | Scan_Number | ? |   |   |
 | Array_Id | ? |   |   |
-| Observation_Id | ? |   |   |
+| Observation_Id | Yes |   |   |
 | State_Id | ? |   |   |
 | Data | ? |   |   |
 | Corrected_Data | ? |   |   |
@@ -52,11 +52,11 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Name | ? |   |   |
+| Name | Yes |   |   |
 | Lofar_station_id | ? |   |   |
 | Type | ? |   |   |
 | Mount | ? |   |   |
-| Position | ? | Orientation <br> position | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Orientation <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#position |
+| Position | No | Orientation <br> position | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Orientation <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#position |
 | Offset | ? |   |   |
 | Dish_diameter | ? |   |   |
 | Lofar_phase_reference | ? |   |   |
@@ -79,25 +79,40 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| Name| Yes |   |   |
+| Code| Yes |   |   |
+| Time| Yes |   |   |
+| Reference_dir | Yes? |   |   |
+| PHASE_DIR  | Yes ?|   |   |
+| DELAY_DIR  | Yes ?|   |   |
 
 #### Observation Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| TELESCOPE_NAME | Yes |   |   |
+| TIME_RANGE | Yes |   |   |
+| PROJECT | Yes |   |   |
+| LOFAR_PROJECT_TITLE  | Yes |   |   |
+| LOFAR_OBSERVATION_FREQUENCY_MAX | Yes |   |   |
+| LOFAR_OBSERVATION_FREQUENCY_MIN | Yes |   |   |
+| LOFAR_OBSERVATION_FREQUENCY_CENTER | Yes |   |   |
+| LOFAR_ANTENNA_SET  | Yes |   |   |
+| LOFAR_PIPELINE_NAME   | Yes |   |   |
+| RELEASE_DATE    | Yes |   |   |
 
 #### Pointing Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| DIRECTION | Yes |   |   |
+| TARGET| Yes |   |   |
 
 #### Polarization Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| NUM_CORR | Yes |   |   |
 
 #### Processor Table
 
@@ -106,6 +121,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | Columns | ? |   |   |
 
 #### Source Table
+Is optional in LOFAR 
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
@@ -116,18 +132,19 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Name | ? |   |   |
-| Ref_frequency | ? |   |   |
-| Chan_freq | ? | Frequency <br> frequency <br> Emfreq | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Emfreq |
-| Chan_width | ? |Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
+| Ref_frequency | Yes |   |   |
+| Chan_freq | Yes| Frequency <br> frequency <br> Emfreq | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Emfreq |
+| Chan_width | Yes |Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | Meas_freq_ref | ? |   |   |
 | Effective_bw | ? |   |   |
-| Resolution | ? |   |   |
-| Total_bandwidth | ? |   |   |
+| Resolution | Yes |   |   |
+| Total_bandwidth | Yes |   |   |
 | Net_sideband | ? |   |   |
 | If_conv_chain | ? |   |   |
 | Freq_group | ? |   |   |
 | Freq_group_name | ? |   |   |
 | Flag_row | ? |   |   |
+| NUM_CHAN | Yes |  |  |
 
 #### State Table
 
