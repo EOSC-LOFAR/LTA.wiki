@@ -73,6 +73,8 @@ See [[Ontology]] page.
 
 References
 ==========
+Wilkinson et al. (2018) A design framework and exemplar metrics for FAIRness. bioRxiv, doi: [10.1101/225490](https://doi.org/10.1101/225490)
+
 Wilkinson et al. (2016) The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data, 3. doi: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 
 Wilkinson et al. (2017) Interoperability and FAIRness through a Novel Combination of Web Technologies. PeerJ Computer Science, 3. doi: [10.7717/peerj-cs.110](https://doi.org/10.7717/peerj-cs.110)
