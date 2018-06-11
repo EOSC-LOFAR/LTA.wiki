@@ -1,20 +1,3 @@
-LOFAR archive
-=============
-- website: https://lta.lofar.eu
-
-How to get access
------------------
-- create account, create affiliation -> follow instructions at login button
-    + after creating account we cannot login: Could not login user to database http://db.lofar.target.nl
-    + cannot change the password (username or password is not valid message)
-- After reading the wiki, access needs to be granted by Science operations and support. This is not clear by following the login instructions
-- We cannot find contact information in the contact list we find from following the wiki. We do find an adress using google.
-- e-mail send to gain access / approve accounts
-
-Observations when using the archive
------------------------------------
-- when using the search functionality on the lofar lta (https://lta.lofar.eu/Lofar?product=Simple&mode=query_page_object), if we put a location (ra/dec) it returns no results.
-
 Useful links
 ============
 - LOFAR LTA data access
@@ -38,7 +21,7 @@ Useful links
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
 - RDF/Linked/FAIR data tools and services:
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. R2RML processor)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
