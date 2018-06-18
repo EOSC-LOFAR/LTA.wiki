@@ -28,7 +28,7 @@ Useful links
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
   - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
-  - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
   - [Zenodo](https://zenodo.org/)
 
 - other
