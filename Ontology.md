@@ -20,60 +20,60 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 |---|---|---|---|
 | Ms_Version | No |   |   |
 | Lofar_Version | No |   |   |
-| Time | Yes | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
-| Antenna1 | ? |   |   |
-| Antenna2 | ? |   |   |
-| Feed1 | ? |   |   |
-| Feed2 | ? |   |   |
-| Data_Desc_Id | ? |   |   |
-| Processor_Id | ? |   |   |
-| Field_Id | ? |   |   |
-| Uvw | ? |   |   |
-| Interval | ? |   |   |
-| Exposure | Yes | IntegrationTime <br> integrationTime <br> Obsexposure | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#IntegrationTime <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#integrationTime <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Obsexposure |
-| Time_Centroid | ? |   |   |
-| Scan_Number | ? |   |   |
-| Array_Id | ? |   |   |
+| Time | No | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
+| Antenna1 | No |   |   |
+| Antenna2 | No |   |   |
+| Feed1 | No |   |   |
+| Feed2 | No |   |   |
+| Data_Desc_Id | No |   |   |
+| Processor_Id | No |   |   |
+| Field_Id | No |   |   |
+| Uvw | No |   |   |
+| Interval | Yes |   |   |
+| Exposure | No | IntegrationTime <br> integrationTime <br> Obsexposure | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#IntegrationTime <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#integrationTime <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Obsexposure |
+| Time_Centroid | No |   |   |
+| Scan_Number | No |   |   |
+| Array_Id | Yes |   |   |
 | Observation_Id | Yes |   |   |
-| State_Id | ? |   |   |
-| Data | ? |   |   |
-| Corrected_Data | ? |   |   |
-| Model_Data | ? |   |   |
-| Video_Point | ? |   |   |
-| Sigma | ? |   |   |
-| Weight | ? |   |   |
-| Weight_Spectrum | ? |   |   |
-| Flag | ? |   |   |
-| Flag_Category | ? |   |   |
-| Flag_Row | ? |   |   |
-| Lofar_Full_Res_Flag | ? |   |   |
+| State_Id | No |   |   |
+| Data | No |   |   |
+| Corrected_Data | No |   |   |
+| Model_Data | No |   |   |
+| Video_Point | No |   |   |
+| Sigma | No |   |   |
+| Weight | No |   |   |
+| Weight_Spectrum | No |   |   |
+| Flag | No |   |   |
+| Flag_Category | No |   |   |
+| Flag_Row | No |   |   |
+| Lofar_Full_Res_Flag | No |   |   |
 
 #### Antenna Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | Name | Yes |   |   |
-| Lofar_station_id | ? |   |   |
-| Type | ? |   |   |
-| Mount | ? |   |   |
+| Lofar_station_id | No |   |   |
+| Type | No |   |   |
+| Mount | No |   |   |
 | Position | No | Orientation <br> position | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Orientation <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#position |
-| Offset | ? |   |   |
-| Dish_diameter | ? |   |   |
-| Lofar_phase_reference | ? |   |   |
-| Flag_row | ? |   |   |
-| Num_chan | ? |   |   |
+| Offset | No |   |   |
+| Dish_diameter | No |   |   |
+| Lofar_phase_reference | No |   |   |
+| Flag_row | No |   |   |
+
 
 #### Data_description Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| SPECTRAL_WINDOW_ID | Yes |   |   |
 
 #### Feed Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| POLARIZATION_TYPE | No |   |   |
 
 #### Field Table
 
@@ -81,10 +81,10 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 |---|---|---|---|
 | Name| Yes |   |   |
 | Code| Yes |   |   |
-| Time| Yes |   |   |
-| Reference_dir | Yes? |   |   |
-| PHASE_DIR  | Yes ?|   |   |
-| DELAY_DIR  | Yes ?|   |   |
+| Time| No |   |   |
+| Reference_dir | No |   |   |
+| PHASE_DIR  | No |   |   |
+| DELAY_DIR  | No |   |   |
 
 #### Observation Table
 
@@ -113,6 +113,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | NUM_CORR | Yes |   |   |
+| CORR_ TYPE | Yes |   |   |
 
 #### Processor Table
 
@@ -131,23 +132,23 @@ Is optional in LOFAR
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| Name | ? |   |   |
+| Name | Yes |   |   |
 | Ref_frequency | Yes |   |   |
-| Chan_freq | Yes| Frequency <br> frequency <br> Emfreq | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Emfreq |
+| Chan_freq | No| Frequency <br> frequency <br> Emfreq | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#frequency <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Emfreq |
 | Chan_width | Yes |Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
-| Meas_freq_ref | ? |   |   |
-| Effective_bw | ? |   |   |
-| Resolution | Yes |   |   |
+| Meas_freq_ref | Yes |   |   |
+| Effective_bw | No |   |   |
+| Resolution | No |   |   |
 | Total_bandwidth | Yes |   |   |
-| Net_sideband | ? |   |   |
-| If_conv_chain | ? |   |   |
-| Freq_group | ? |   |   |
-| Freq_group_name | ? |   |   |
-| Flag_row | ? |   |   |
+| Net_sideband | No |   |   |
+| If_conv_chain | No |   |   |
+| Freq_group | No |   |   |
+| Freq_group_name | No |   |   |
+| Flag_row | No |   |   |
 | NUM_CHAN | Yes |  |  |
 
 #### State Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA url(s) |
 |---|---|---|---|
-| Columns | ? |   |   |
+| Columns | No |   |   |
