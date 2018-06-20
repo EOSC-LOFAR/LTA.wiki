@@ -1,20 +1,3 @@
-LOFAR archive
-=============
-- website: https://lta.lofar.eu
-
-How to get access
------------------
-- create account, create affiliation -> follow instructions at login button
-    + after creating account we cannot login: Could not login user to database http://db.lofar.target.nl
-    + cannot change the password (username or password is not valid message)
-- After reading the wiki, access needs to be granted by Science operations and support. This is not clear by following the login instructions
-- We cannot find contact information in the contact list we find from following the wiki. We do find an adress using google.
-- e-mail send to gain access / approve accounts
-
-Observations when using the archive
------------------------------------
-- when using the search functionality on the lofar lta (https://lta.lofar.eu/Lofar?product=Simple&mode=query_page_object), if we put a location (ra/dec) it returns no results.
-
 Useful links
 ============
 - LOFAR LTA data access
@@ -38,14 +21,14 @@ Useful links
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
 - RDF/Linked/FAIR data tools and services:
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance)
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. R2RML processor)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
-  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe)
-  - [EPIC PID](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
+  - [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
   - [Zenodo](https://zenodo.org/)
 
 - other
@@ -62,7 +45,7 @@ TODO
   - Is this structure machine-readable? Suggestion: Install the (Python) [FDP](https://github.com/NLeSC/ODEX-FAIRDataPoint/tree/master/fdp-api/python) and try to fill in the config file.
   
 2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
-  - Which domain-specific vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, IVOA Ontology)
+  - Which (domain-specific) vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, VoID, IVOA Ontology)
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
   - "Semantify" the (meta)data i.e. transform into RDF and make these available through services.
 
@@ -90,6 +73,8 @@ See [[Ontology]] page.
 
 References
 ==========
+Wilkinson et al. (2018) A design framework and exemplar metrics for FAIRness. bioRxiv, doi: [10.1101/225490](https://doi.org/10.1101/225490)
+
 Wilkinson et al. (2016) The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data, 3. doi: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 
 Wilkinson et al. (2017) Interoperability and FAIRness through a Novel Combination of Web Technologies. PeerJ Computer Science, 3. doi: [10.7717/peerj-cs.110](https://doi.org/10.7717/peerj-cs.110)
