@@ -29,6 +29,7 @@ Useful links
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
+  - [FAIRsharing.org](https://fairsharing.org/collection/IVOA)
   - [EUDAT](https://eudat.eu/) B2x services
      - [B2HANDLE](https://www.eudat.eu/services/userdoc/b2handle), [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
      - [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
