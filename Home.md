@@ -1,6 +1,6 @@
 Useful links
 ============
-- LOFAR LTA data access
+- [LOFAR Long-Term Archive](https://www.astron.nl/radio-observatory/system-capabilities/depth-technical-information/lofar-data-archive/lofar-data-arch) (LTA)
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
