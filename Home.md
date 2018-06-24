@@ -4,6 +4,7 @@ Useful links
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
+- List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data
 
 - Physics/astronomy-related standards, schemas, ontologies etc.
   - [IVOA](http://www.ivoa.net/astronomers/) standards
