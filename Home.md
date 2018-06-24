@@ -3,7 +3,7 @@ Useful links
 - [LOFAR Long-Term Archive](https://www.astron.nl/radio-observatory/system-capabilities/depth-technical-information/lofar-data-archive/lofar-data-arch) (LTA)
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
-  - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
+  - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks) ([Astro-WISE](http://www.astro-wise.org/))
 - List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data (via the [SAO/NASA Astrophysics Data System](https://ui.adsabs.harvard.edu/))
 
 - Physics/astronomy-related standards, schemas, ontologies etc.
