@@ -7,7 +7,7 @@ Useful links
 - List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data (via the [SAO/NASA Astrophysics Data System](https://ui.adsabs.harvard.edu/))
 
 - Physics/astronomy-related standards, schemas, ontologies etc.
-  - [IVOA](http://www.ivoa.net/astronomers/) standards
+  - [IVOA](http://www.ivoa.net/astronomers/) standards (see [IVOA Semantics WG](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics))
      - [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
      - [VO applications](http://www.ivoa.net/astronomers/applications.html)
      - [Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) ([OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl))
