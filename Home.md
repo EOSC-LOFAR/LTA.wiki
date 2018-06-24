@@ -28,8 +28,9 @@ Useful links
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
-  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
-  - [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [EUDAT](https://eudat.eu/) B2x services
+     - [B2HANDLE](https://www.eudat.eu/services/userdoc/b2handle), [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
+     - [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
   - [Zenodo](https://zenodo.org/)
 
 - other
