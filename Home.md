@@ -21,8 +21,9 @@ Useful links
   - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
-- RDF/Linked/FAIR data tools and services:
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. R2RML processor)
+- FAIR/Liked Data tools, standards and services:
+   - W3C [RDB2RDF](https://www.w3.org/2001/sw/rdb2rdf/) recommendations
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. [R2RML](http://vos.openlinksw.com/owiki/wiki/VOS/VirtR2RML) processor)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
@@ -49,7 +50,7 @@ TODO
 2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
   - Which (domain-specific) vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, VoID, IVOA Ontology)
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
-  - "Semantify" the (meta)data i.e. transform into RDF and make these available through services.
+  - Transform the relational data into RDF graph ("semantification") and deploy using Linked Data services
 
 Complementary Ideas
 ====
@@ -69,9 +70,9 @@ Complementary Ideas
   - Search tool #2: https://github.com/csiro-rds/casda_vo_tools including ConeSearch, TAP etc.
   - Search tool #3: http://ia2.oats.inaf.it/vo-services/vo-dance including ConeSearch, TAP etc.
 
-Ontology-Schema Mapping
+Ontology-based Database Access
 ====
-See [[Ontology]] page.
+See [[Ontology]]/schema mapping page.
 
 References
 ==========
