@@ -14,7 +14,7 @@ The following lists all catalogues of the LOFAR LTA (currently only the Measurem
 
 The following lists all tables of the MeasurementSet catalogue. Per table, all columns names are listed, followed by an indicator showing whether this column is relevant for our objective of finding an ontology mapping. For relevant columns, the related IVOA term(s) including their URIs/IRIs are given.
 
-#### ??? Table
+#### AntennaField Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
@@ -32,13 +32,13 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | y |   |   |   |
 | z |   |   |   |
 
-#### ??? Table
+#### ArrayBeam Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | beamNumber |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | dispersionMeasure |   |   |   |
 | numberOfSubbands |   |   |   |
 | samplingTime |   |   |   |
@@ -159,12 +159,12 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | strategyName |   |   |   |
 | timeIntegrationStep |   |   |   |
 
-#### ??? Table
+#### CoherentStokes Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | frequencyDownsamplingFactor |   |   |   |
 | numberOfCollapsedChannels |   |   |   |
 | numberOfStations |   |   |   |
@@ -174,13 +174,13 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | stokesStr |   |   |   |
 | timeDownsamplingFactor |   |   |   |
 
-#### ??? Table
+#### CoherentStokesBeam Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | beamNumber |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | dispersionMeasure |   |   |   |
 | numberOfSubbands |   |   |   |
 | samplingTime |   |   |   |
@@ -198,13 +198,13 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | db_object_type |   |   |   |
 | username |   |   |   |
 
-#### ??? Table
+#### CorrelatedDataProduct Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | centralFrequency |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | creationDate |   |   |   |
 | dataProductIdentifier |   |   |   |
 | dataProductIdentifierName |   |   |   |
@@ -233,12 +233,12 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | subArrayPointingIdentifierSour |   |   |   |
 | subband |   |   |   |
 
-#### ??? Table
+#### Correlator Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | integrationInterval |   |   |   |
 | processingType |   |   |   |
 
@@ -317,25 +317,25 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | URI |   |   |   |
 | uriRanking |   |   |   |
 
-#### ??? Table
+#### FlysEye Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | processingType |   |   |   |
 | rawSamplingTime |   |   |   |
 | samplingTime |   |   |   |
 | stokesStr |   |   |   |
 | timeDownsamplingFactor |   |   |   |
 
-#### ??? Table
+#### FlysEyeBeam Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | beamNumber |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | dispersionMeasure |   |   |   |
 | numberOfSubbands |   |   |   |
 | samplingTime |   |   |   |
@@ -442,12 +442,12 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | strategyName |   |   |   |
 | timeIntegrationStep |   |   |   |
 
-#### ??? Table
+#### IncoherentStokes Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | frequencyDownsamplingFactor |   |   |   |
 | numberOfCollapsedChannels |   |   |   |
 | numberOfStations |   |   |   |
@@ -457,13 +457,13 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | stokesStr |   |   |   |
 | timeDownsamplingFactor |   |   |   |
 
-#### ??? Table
+#### IncoherentStokesBeam Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | beamNumber |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | dispersionMeasure |   |   |   |
 | numberOfSubbands |   |   |   |
 | samplingTime |   |   |   |
@@ -541,21 +541,21 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | name |   |   |   |
 | value |   |   |   |
 
-#### ??? Table
+#### NonStandard Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | processingType |   |   |   |
 
-#### ??? Table
+#### Observation Table
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | antennaSet |   |   |   |
 | channelsPerSubband |   |   |   |
-| channelWidth |   |   |   |
+| channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | clock |   |   |   |
 | creationDate |   |   |   |
 | duration |   |   |   |
