@@ -1,0 +1,834 @@
+## References
+
+The following lists some useful references related to the LOFAR LTA ontology mapping.
+
+ - IVOA: [About](http://ivoa.net/about/index.html) | [Glossary](http://ivoa.net/astronomers/vo_glossary.html) | [Wiki](http://wiki.ivoa.net/twiki/bin/view/IVOA) | [Semantics Working Group](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
+ - IVOA Vocabulary: [Description](http://www.ivoa.net/documents/latest/Vocabularies.html) | [Detailed](http://www.ivoa.net/documents/REC/Semantics/Vocabularies-20091007.html) | [Download](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/)
+ - LOFAR MeasurementSet: [Description](https://www.astron.nl/lofarwiki/doku.php?id=public:documents:lofar_documents) | [Download](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf)
+
+## Ontology Mapping
+
+The following lists all catalogues of the LOFAR LTA (currently only the MeasurementSet catalogue).
+
+### MeasurementSet
+
+The following lists all tables of the MeasurementSet catalogue. Per table, all columns names are listed, followed by an indicator showing whether this column is relevant for our objective of finding an ontology mapping. For relevant columns, the related IVOA term(s) including their URIs/IRIs are given.
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| coordinateSystem |   |   |   |
+| creationDate |   |   |   |
+| isValid |   |   |   |
+| latitude |   |   |   |
+| longitude |   |   |   |
+| name |   |   |   |
+| number |   |   |   |
+| radius |   |   |   |
+| timestampEnd |   |   |   |
+| timestampStart |   |   |   |
+| x |   |   |   |
+| y |   |   |   |
+| z |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| beamNumber |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| dispersionMeasure |   |   |   |
+| numberOfSubbands |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| subArrayPointingIdentifier |   |   |   |
+| subArrayPointingIdentifierName |   |   |   |
+| subArrayPointingIdentifierSour |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| demixing |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| flagAutoCorrelations |   |   |   |
+| frequencyIntegrationStep |   |   |   |
+| isValid |   |   |   |
+| numberOfCorrelatedDataProducts |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| timeIntegrationStep |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| length |   |   |   |
+| name |   |   |   |
+| number |   |   |   |
+| units |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| altitude |   |   |   |
+| azimuth |   |   |   |
+| declination |   |   |   |
+| equinox |   |   |   |
+| rightAscension |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| numberOfBeams |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| centerDEC |   |   |   |
+| centerRA |   |   |   |
+| creation_date |   |   |   |
+| heightDEC |   |   |   |
+| is_valid |   |   |   |
+| llDEC |   |   |   |
+| llRA |   |   |   |
+| lrDEC |   |   |   |
+| lrRA |   |   |   |
+| ulDEC |   |   |   |
+| ulRA |   |   |   |
+| urDEC |   |   |   |
+| urRA |   |   |   |
+| widthRA |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| demixing |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| flagAutoCorrelations |   |   |   |
+| frequencyIntegrationStep |   |   |   |
+| isValid |   |   |   |
+| numberOfCorrelatedDataProducts |   |   |   |
+| numberOfInstrumentModels |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| skyModelDatabase |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| timeIntegrationStep |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| frequencyDownsamplingFactor |   |   |   |
+| numberOfCollapsedChannels |   |   |   |
+| numberOfStations |   |   |   |
+| processingType |   |   |   |
+| rawSamplingTime |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| timeDownsamplingFactor |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| beamNumber |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| dispersionMeasure |   |   |   |
+| numberOfSubbands |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| subArrayPointingIdentifier |   |   |   |
+| subArrayPointingIdentifierName |   |   |   |
+| subArrayPointingIdentifierSour |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| content |   |   |   |
+| creation_date |   |   |   |
+| db_object_type |   |   |   |
+| username |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| centralFrequency |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| integrationInterval |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| maximumFrequency |   |   |   |
+| minimumFrequency |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| stationSubband |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+| subArrayPointingIdentifier |   |   |   |
+| subArrayPointingIdentifierName |   |   |   |
+| subArrayPointingIdentifierSour |   |   |   |
+| subband |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| integrationInterval |   |   |   |
+| processingType |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| filename |   |   |   |
+| globalname |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| equinox |   |   |   |
+| latitudePole |   |   |   |
+| longitudePole |   |   |   |
+| PC0_0 |   |   |   |
+| PC0_1 |   |   |   |
+| PC1_0 |   |   |   |
+| PC1_1 |   |   |   |
+| projection |   |   |   |
+| raDecSystem |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| increment |   |   |   |
+| length |   |   |   |
+| maximumValue |   |   |   |
+| minimumValue |   |   |   |
+| name |   |   |   |
+| number |   |   |   |
+| referencePixel |   |   |   |
+| referenceValue |   |   |   |
+| units |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creation_date |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| filesize |   |   |   |
+| hash_adler32 |   |   |   |
+| hash_md5 |   |   |   |
+| hash_type |   |   |   |
+| hash_value |   |   |   |
+| isValid |   |   |   |
+| location |   |   |   |
+| priority |   |   |   |
+| protocol |   |   |   |
+| URI |   |   |   |
+| uriRanking |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| processingType |   |   |   |
+| rawSamplingTime |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| timeDownsamplingFactor |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| beamNumber |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| dispersionMeasure |   |   |   |
+| numberOfSubbands |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| subArrayPointingIdentifier |   |   |   |
+| subArrayPointingIdentifierName |   |   |   |
+| subArrayPointingIdentifierSour |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| category |   |   |   |
+| creation_date |   |   |   |
+| db_object_type |   |   |   |
+| description |   |   |   |
+| filename |   |   |   |
+| filesize |   |   |   |
+| globalname |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| latest_query |   |   |   |
+| session_id |   |   |   |
+| sql |   |   |   |
+| table |   |   |   |
+| timestamp |   |   |   |
+| total_query |   |   |   |
+| total_rows |   |   |   |
+| total_time |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| hostname |   |   |   |
+| ip |   |   |   |
+| is_bot |   |   |   |
+| mode |   |   |   |
+| project |   |   |   |
+| request_id |   |   |   |
+| session_id |   |   |   |
+| timestamp |   |   |   |
+| total_seconds |   |   |   |
+| url |   |   |   |
+| useragent |   |   |   |
+| username |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| nr_of_files |   |   |   |
+| session_id |   |   |   |
+| stage_result |   |   |   |
+| total_filesize |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| hostname |   |   |   |
+| ip |   |   |   |
+| is_bot |   |   |   |
+| project |   |   |   |
+| request_id |   |   |   |
+| session_id |   |   |   |
+| timestamp |   |   |   |
+| total_seconds |   |   |   |
+| url |   |   |   |
+| useragent |   |   |   |
+| username |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| calibrationStrategy |   |   |   |
+| creationDate |   |   |   |
+| demixing |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| frequencyIntegrationStep |   |   |   |
+| imagerIntegrationTime |   |   |   |
+| imagerStrategy |   |   |   |
+| isValid |   |   |   |
+| numberOfCorrelatedDataProducts |   |   |   |
+| numberOfInstrumentModels |   |   |   |
+| numberOfMajorCycles |   |   |   |
+| numberOfSkyImages |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| skyModelDatabase |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| timeIntegrationStep |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| frequencyDownsamplingFactor |   |   |   |
+| numberOfCollapsedChannels |   |   |   |
+| numberOfStations |   |   |   |
+| processingType |   |   |   |
+| rawSamplingTime |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| timeDownsamplingFactor |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| beamNumber |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| dispersionMeasure |   |   |   |
+| numberOfSubbands |   |   |   |
+| samplingTime |   |   |   |
+| stokesStr |   |   |   |
+| subArrayPointingIdentifier |   |   |   |
+| subArrayPointingIdentifierName |   |   |   |
+| subArrayPointingIdentifierSour |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| length |   |   |   |
+| name |   |   |   |
+| number |   |   |   |
+| units |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| isValid |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| subbandGroupsPerMS |   |   |   |
+| subbandsPerSubbandGroup |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| altitude |   |   |   |
+| azimuth |   |   |   |
+| declination |   |   |   |
+| equinox |   |   |   |
+| rightAscension |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| name |   |   |   |
+| value |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| processingType |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| antennaSet |   |   |   |
+| channelsPerSubband |   |   |   |
+| channelWidth |   |   |   |
+| clock |   |   |   |
+| creationDate |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| instrumentFilter |   |   |   |
+| isValid |   |   |   |
+| nrStationsCore |   |   |   |
+| nrStationsInternational |   |   |   |
+| nrStationsRemote |   |   |   |
+| numberOfBeamFormedDataProducts |   |   |   |
+| numberOfBitsPerSample |   |   |   |
+| numberOfCorrelatedDataProducts |   |   |   |
+| numberOfStations |   |   |   |
+| numberOfSubArrayPointings |   |   |   |
+| numberOfTransientBufferBoardEv |   |   |   |
+| observationDescription |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| observingMode |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| stationSelection |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| timeSystem |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| comment |   |   |   |
+| linecount |   |   |   |
+| name |   |   |   |
+| value |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| identifier |   |   |   |
+| identifierSource |   |   |   |
+| numberOfEntries |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| isValid |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| numberOfAxes |   |   |   |
+| numberOfCoordinates |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| altitude |   |   |   |
+| azimuth |   |   |   |
+| declination |   |   |   |
+| equinox |   |   |   |
+| rightAscension |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| stokes |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| isValid |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| identifier |   |   |   |
+| identifierName |   |   |   |
+| identifierSource |   |   |   |
+| relationType |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| contactAuthor |   |   |   |
+| primaryInvestigator |   |   |   |
+| projectCode |   |   |   |
+| projectDescription |   |   |   |
+| releaseDate |   |   |   |
+| telescope |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| dataType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| dataType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| convertRawTo8bit |   |   |   |
+| creationDate |   |   |   |
+| doSinglePulseAnalysis |   |   |   |
+| duration |   |   |   |
+| endTime |   |   |   |
+| isValid |   |   |   |
+| observationId |   |   |   |
+| observationIdSource |   |   |   |
+| pipelineName |   |   |   |
+| pipelineVersion |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| pulsarSelection |   |   |   |
+| releaseDate |   |   |   |
+| runRotationalRAdioTransientsAn |   |   |   |
+| skipConvertRawIntoFoldedPSRFIT |   |   |   |
+| skipDataFolding |   |   |   |
+| skipDynamicSpectrum |   |   |   |
+| skipOptimizePulsarProfile |   |   |   |
+| skipPreFold |   |   |   |
+| skipRFIExcision |   |   |   |
+| startTime |   |   |   |
+| strategyDescription |   |   |   |
+| strategyName |   |   |   |
+| subintegrationLength |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| processingType |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| imagerIntegrationTime |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| locationFrame |   |   |   |
+| numberOfAxes |   |   |   |
+| numberOfCoordinates |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| restoringBeamMajor |   |   |   |
+| restoringBeamMinor |   |   |   |
+| rmsNoise |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion |   |   |   |
+| timeFrame |   |   |   |
+
+#### ??? Table
+
+| LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
+|---|---|---|---|
+| creationDate |   |   |   |
+| dataProductIdentifier |   |   |   |
+| dataProductIdentifierName |   |   |   |
+| dataProductIdentifierSource |   |   |   |
+| dataProductType |   |   |   |
+| fileFormat |   |   |   |
+| filename |   |   |   |
+| globalname |   |   |   |
+| isDirty |   |   |   |
+| isValid |   |   |   |
+| processIdentifier |   |   |   |
+| processIdentifierName |   |   |   |
+| processIdentifierSource |   |   |   |
+| releaseDate |   |   |   |
+| storageWriter |   |   |   |
+| storageWriterVersion
