@@ -1,12 +1,13 @@
 Useful links
 ============
-- LOFAR LTA data access
+- [LOFAR Long-Term Archive](https://www.astron.nl/radio-observatory/system-capabilities/depth-technical-information/lofar-data-archive/lofar-data-arch) (LTA)
   - [web interface](https://lta.lofar.eu/)
   - [web service](https://lta-dbview.lofar.eu/DbView)
-  - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks)
+  - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks) ([Astro-WISE](http://www.astro-wise.org/))
+- List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data (via the [SAO/NASA Astrophysics Data System](https://ui.adsabs.harvard.edu/))
 
 - Physics/astronomy-related standards, schemas, ontologies etc.
-  - [IVOA](http://www.ivoa.net/astronomers/) standards
+  - [IVOA](http://www.ivoa.net/astronomers/) standards (see [IVOA Semantics WG](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics))
      - [VO concepts](http://www.ivoa.net/deployers/intro_to_vo_concepts.html)
      - [VO applications](http://www.ivoa.net/astronomers/applications.html)
      - [Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/) ([OWL](http://wiki.ivoa.net/internal/IVOA/IvoaSemantics/ObjectTypes_1.500.owl))
@@ -20,15 +21,20 @@ Useful links
   - Mikulski Archive for Space Telescopes (MAST): https://archive.stsci.edu/
   - Herschel Science Archive: http://archives.esac.esa.int/hsa/whsa/
 
-- RDF/Linked/FAIR data tools and services:
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. R2RML processor)
+- FAIR/Liked Data tools, standards and services:
+   - [FAIR Data Guiding Principles](https://www.dtls.nl/fair-data/fair-principles-explained/)
+   - [Linked Data](https://www.w3.org/standards/semanticweb/data) approach
+   - W3C [RDB2RDF](https://www.w3.org/2001/sw/rdb2rdf/) recommendations
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) (incl. [R2RML](http://vos.openlinksw.com/owiki/wiki/VOS/VirtR2RML) processor)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
   - [OpenRefine](https://github.com/OpenRefine)
   - [Protege](https://protege.stanford.edu/)
-  - [EUDAT](https://eudat.eu/) [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
-  - [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
+  - [FAIRsharing.org](https://fairsharing.org/collection/IVOA)
+  - [EUDAT](https://eudat.eu/) B2x services
+     - [B2HANDLE](https://www.eudat.eu/services/userdoc/b2handle), [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
+     - [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
   - [Zenodo](https://zenodo.org/)
 
 - other
@@ -47,7 +53,7 @@ TODO
 2. Make the (meta)data available in a machine-readable and semantically interoperable format(s).
   - Which (domain-specific) vocabularies and/or ontologies are relevant for this use case? (e.g. DCMI, DCAT, VoID, IVOA Ontology)
   - Which terms (or URIs/IRIs) can be used to describe (identify) the data and associated metadata?
-  - "Semantify" the (meta)data i.e. transform into RDF and make these available through services.
+  - Transform the relational data into RDF graph ("semantification") and deploy using Linked Data services
 
 Complementary Ideas
 ====
@@ -67,9 +73,9 @@ Complementary Ideas
   - Search tool #2: https://github.com/csiro-rds/casda_vo_tools including ConeSearch, TAP etc.
   - Search tool #3: http://ia2.oats.inaf.it/vo-services/vo-dance including ConeSearch, TAP etc.
 
-Ontology-Schema Mapping
+Ontology-based Database Access
 ====
-See [[Ontology]] page.
+See [[Ontology]]/schema mapping page.
 
 References
 ==========
