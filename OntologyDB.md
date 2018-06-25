@@ -59,7 +59,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | frequencyIntegrationStep |   |   |   |
 | isValid |   |   |   |
 | numberOfCorrelatedDataProducts |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
@@ -145,7 +145,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | isValid |   |   |   |
 | numberOfCorrelatedDataProducts |   |   |   |
 | numberOfInstrumentModels |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
@@ -428,7 +428,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | numberOfInstrumentModels |   |   |   |
 | numberOfMajorCycles |   |   |   |
 | numberOfSkyImages |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
@@ -510,7 +510,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | duration |   |   |   |
 | endTime |   |   |   |
 | isValid |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
@@ -572,7 +572,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | numberOfSubArrayPointings |   |   |   |
 | numberOfTransientBufferBoardEv |   |   |   |
 | observationDescription |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | observingMode |   |   |   |
 | processIdentifier |   |   |   |
@@ -613,7 +613,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | duration |   |   |   |
 | endTime |   |   |   |
 | isValid |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
@@ -672,7 +672,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | duration |   |   |   |
 | endTime |   |   |   |
 | isValid |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | processIdentifier |   |   |   |
 | processIdentifierName |   |   |   |
@@ -756,7 +756,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | duration |   |   |   |
 | endTime |   |   |   |
 | isValid |   |   |   |
-| observationId |   |   |   |
+| observationId | Yes | Identification<br>identification<br>Metaid | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification<br>www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
 | observationIdSource |   |   |   |
 | pipelineName |   |   |   |
 | pipelineVersion |   |   |   |
