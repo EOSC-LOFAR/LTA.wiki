@@ -25,7 +25,7 @@ Useful links
    - [FAIR Data Guiding Principles](https://www.dtls.nl/fair-data/fair-principles-explained/)
    - [Linked Data](https://www.w3.org/standards/semanticweb/data) approach
    - W3C [RDB2RDF](https://www.w3.org/2001/sw/rdb2rdf/) recommendations
-  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) ([example](http://104.155.86.200/fct/) instance) (incl. [R2RML](http://vos.openlinksw.com/owiki/wiki/VOS/VirtR2RML) processor)
+  - [Virtuoso Universal Server](https://virtuoso.openlinksw.com/) (incl. [R2RML](http://vos.openlinksw.com/owiki/wiki/VOS/VirtR2RML) processor)
   - [FAIR Data Point](https://www.research-software.nl/software/fairdatapoint) ([example](http://fdp.biotools.nl:8080/) instance)
   - [Oracle RDF Graph](https://docs.oracle.com/database/121/RDFRM/rdf-views.htm#RDFRM555)
   - [grlc](https://www.research-software.nl/software/grlc) WebAPI
