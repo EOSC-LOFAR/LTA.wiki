@@ -8,7 +8,11 @@ Useful links
 
 - Physics/astronomy-related data standards, controlled vocabs, ontologies etc.
   - [IVOA](http://www.ivoa.net/) and [IVOA Semantics WG](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
-  - Unified Content Descriptors ([UCD](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf)) vocabulary for describing astronomical data quantities
+  - [IVOA](http://www.ivoa.net/rdf/Vocabularies/) vocabs
+     - Unified Content Descriptors ([UCD](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf)) 
+vocabulary for describing astronomical data quantities
+     - [IVOAT](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf) Thesaurus
+     - [AAkeys](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.rdf)
   - [Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/)
   - [Astronomy/Science ontologies](https://www.astro.umd.edu/~eshaya/astro-onto/)
   - [Ontology of units of Measure](https://github.com/HajoRijgersberg/OM) (OM)
