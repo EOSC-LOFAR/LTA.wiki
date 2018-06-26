@@ -6,7 +6,7 @@ Useful links
   - [Python API](https://www.astron.nl/lofarwiki/doku.php?id=public:lta_tricks) ([Astro-WISE](http://www.astro-wise.org/))
 - List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data (via the [SAO/NASA Astrophysics Data System](https://ui.adsabs.harvard.edu/))
 
-- Physics/astronomy-related standards, controlled vocabs, ontologies etc.
+- Physics/astronomy-related data standards, controlled vocabs, ontologies etc.
   - [IVOA](http://www.ivoa.net/) and [IVOA Semantics WG](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
   - Unified Content Descriptors ([UCD](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf)) vocabulary for describing astronomical data quantities
   - [Ontology of Astronomical Object Types](http://www.ivoa.net/documents/Notes/AstrObjectOntology/)
