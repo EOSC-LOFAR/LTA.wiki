@@ -18,11 +18,11 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
-| coordinateSystem |   |   |   |
+| coordinateSystem |   | CoordinateSystems<br>coordinateSystem<br>Pos | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rd#CoordinateSystems<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#coordinateSystem<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Pos |
 | creationDate |   |   |   |
 | isValid |   |   |   |
-| latitude |   |   |   |
-| longitude |   |   |   |
+| latitude |   | Latitude<br>latitude<br>Posbodyrclat | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rd#Latitude<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#latitude<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Posbodyrclat |
+| longitude |   | Longitude<br>longitude<br>Posbodyrclong | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rd#Longitude<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#longitude<br>http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Posbodyrclong |
 | name |   |   |   |
 | number |   |   |   |
 | radius |   |   |   |
