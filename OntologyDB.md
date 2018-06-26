@@ -53,7 +53,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 |---|---|---|---|
 | creationDate |   |   |   |
 | demixing |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | flagAutoCorrelations |   |   |   |
 | frequencyIntegrationStep |   |   |   |
@@ -138,7 +138,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 |---|---|---|---|
 | creationDate |   |   |   |
 | demixing |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | flagAutoCorrelations |   |   |   |
 | frequencyIntegrationStep |   |   |   |
@@ -210,7 +210,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | dataProductIdentifierName |   |   |   |
 | dataProductIdentifierSource |   |   |   |
 | dataProductType |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | fileFormat |   |   |   |
 | filename |   |   |   |
@@ -418,7 +418,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | calibrationStrategy |   |   |   |
 | creationDate |   |   |   |
 | demixing |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | frequencyIntegrationStep |   |   |   |
 | imagerIntegrationTime |   |   |   |
@@ -507,7 +507,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | creationDate |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | isValid |   |   |   |
 | observationId | Yes | Identification <br> identification <br> Metaid | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
@@ -558,7 +558,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | channelWidth | Yes | Instrbandwidth | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Instrbandwidth |
 | clock |   |   |   |
 | creationDate |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | instrumentFilter |   |   |   |
 | isValid |   |   |   |
@@ -610,7 +610,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | creationDate |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | isValid |   |   |   |
 | observationId | Yes | Identification <br> identification <br> Metaid | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
@@ -669,7 +669,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | LOFAR term | Relevant | IVOA term(s) | IVOA URI(s) |
 |---|---|---|---|
 | creationDate |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | isValid |   |   |   |
 | observationId | Yes | Identification <br> identification <br> Metaid | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
@@ -753,7 +753,7 @@ The following lists all tables of the MeasurementSet catalogue. Per table, all c
 | convertRawTo8bit |   |   |   |
 | creationDate |   |   |   |
 | doSinglePulseAnalysis |   |   |   |
-| duration |   |   |   |
+| duration |   | Timeduration | www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Timeduration |
 | endTime |   | Time <br> time <br> Time | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#time <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Time |
 | isValid |   |   |   |
 | observationId | Yes | Identification <br> identification <br> Metaid | http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IAUT93/IAUT93.rdf#Identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf#identification <br> http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf#Metaid |
