@@ -39,12 +39,9 @@ vocabulary for describing astronomical data quantities
      - [B2HANDLE](https://www.eudat.eu/services/userdoc/b2handle), [ePIC PID](http://www.pidconsortium.eu/) service at [SURFsara](https://userinfo.surfsara.nl/systems/epic-pid)
      - [B2SAFE](https://userinfo.surfsara.nl/systems/b2safe) ([-FAIR](https://github.com/jonimoreira/B2SHARE-FAIR))
   - [Zenodo](https://zenodo.org/)
-  - [FAIR Metrics](https://github.com/FAIRMetrics/Metrics)
+  - [FAIR Metrics](https://github.com/FAIRMetrics/Metrics) ([ALL](http://htmlpreview.github.io/?https://github.com/FAIRMetrics/Metrics/blob/master/ALL.html))
      - [FAIR Metrics Evaluation Results](https://github.com/FAIRMetrics/Metrics/blob/master/Evaluation_Of_Metrics/Supplementary%20Information_%20FM%20Evaluation%20Results.pdf)
 
-
-- other
-  - [Astropy](http://www.astropy.org/)
 
 TODO
 ====
