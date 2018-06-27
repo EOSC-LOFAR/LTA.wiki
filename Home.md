@@ -7,8 +7,8 @@ Useful links
 - List of [papers](http://www.astron.nl/radio-observatory/lofar-science/lofar-papers/lofar-papers) referencing LOFAR data (via the [SAO/NASA Astrophysics Data System](https://ui.adsabs.harvard.edu/))
 
 - Physics/astronomy-related data standards, controlled vocabs, ontologies etc.
-  - [IVOA](http://www.ivoa.net/) [Semantics Working Group](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
-  - IVOA vocabularies: [Description](http://www.ivoa.net/documents/REC/Semantics/Vocabularies-20091007.html)|[Download](http://www.ivoa.net/rdf/Vocabularies/)
+  - [IVOA](http://www.ivoa.net/): [Docs & standards](http://www.ivoa.net/documents/) | [Semantics Working Group](http://wiki.ivoa.net/twiki/bin/view/IVOA/IvoaSemantics)
+  - IVOA vocabularies: [Description](http://www.ivoa.net/documents/REC/Semantics/Vocabularies-20091007.html) | [Download](http://www.ivoa.net/rdf/Vocabularies/)
      - [UCD](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/UCD/UCD.rdf) (Unified Content Descriptors vocabulary for describing astronomical data quantities)
      - [IVOAT](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/IVOAT/IVOAT.rdf) Thesaurus
      - [AAkeys](http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.rdf)
