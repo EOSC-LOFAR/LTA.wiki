@@ -17,6 +17,7 @@ Useful links
   - [Ontology of units of Measure](https://github.com/HajoRijgersberg/OM) (OM)
   - [QUDT Ontologies](http://www.qudt.org/) for units of measure, quantity kind, dimensions and data types
   - Flexible Image Transport System ([FITS](https://fits.gsfc.nasa.gov/)) data format
+  - [LOFAR MeasurementSet](https://www.astron.nl/lofarwiki/lib/exe/fetch.php?media=public:documents:ms2_description_for_lofar_2.08.01.pdf)
 
 - example catalogs:
   - Sloan digital sky survey (SDSS): http://www.sdss.org
