@@ -47,6 +47,7 @@ TODO
 ====
 1. Get to know your data(sets) and use case.
   - Which data are relevant or subject of this use case? (e.g. see [LOFAR DBView](https://lta-dbview.lofar.eu/DbView))
+	- The terms "Epoch, Spectral Window, Pointing, FWHM, Duration" were identified by Astronomy expert Hanno Spreeuw as relevant. In [Ontology](Ontology), columns of the MS were identified as relevant. This lead to the selection of "Observation", "Pointing" and "SubArrayPointing" as the 3 DB tables to analyse.
   - How do you access the (meta)data using which protocols?
   - Which data can (not) be referred to by persistent IDs?
   - In what formats are the data distributed?
