@@ -83,7 +83,7 @@ See [[Ontology]]/schema mapping page.
 
 References
 ==========
-Wilkinson et al. (2018) A design framework and exemplar metrics for FAIRness. bioRxiv, doi: [10.1101/225490](https://doi.org/10.1101/225490)
+Wilkinson et al. (2018) A design framework and exemplar metrics for FAIRness, Scientific Data, 5. doi: [10.25504/FAIRsharing.WWI10U](https://doi.org/10.25504/FAIRsharing.WWI10U)
 
 Wilkinson et al. (2016) The FAIR Guiding Principles for scientific data management and stewardship, Scientific Data, 3. doi: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)
 
