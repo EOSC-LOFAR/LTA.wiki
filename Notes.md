@@ -12,6 +12,10 @@ Example SPARQL query: `SELECT * FROM <https://lta-dbview.lofar.eu/> WHERE {?s ?p
 
 View some triples [here](http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2Ffdp.lofarpipelines-astron.surf-hosted.nl%3A8890%2Fobservation%2F106090) in the Faceted Browser.
 
+[FDP](http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Ffdp)
+[Catalog](http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fcatalog%2Fastron-01)
+[Dataset](http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdataset%2Flofar-lta-dbview)
+[Distribution](http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/describe/?url=http%3A%2F%2F0.0.0.0%3A8080%2Fdistribution%2Flofar-lta-dbview-sparql)
 ---
 Observations:
 https://lta.lofar.eu/Lofar?mode=query_result_page&latest=1&product=Observation
