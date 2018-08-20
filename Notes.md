@@ -2,9 +2,9 @@
 
 | service | URL |
 |---------|-----|
-| FAIR Data Point | http://fdp.lofarpipelines-astron.surf-hosted.nl:8080/ |
-| Virtuoso SPARQL Endpoint | http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/sparql |
-| Virtuoso Faceted Browser | http://fdp.lofarpipelines-astron.surf-hosted.nl:8890/fct |
+| FAIR Data Point | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8080/ |
+| Virtuoso SPARQL Endpoint | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/sparql |
+| Virtuoso Faceted Browser | http://lofar-ld.lofarpipelines-astron.surf-hosted.nl:8890/fct |
 
 RDF graph IRI: `https://lta-dbview.lofar.eu/`
 
